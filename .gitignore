@@ -1,0 +1,10 @@
+/node_modules/
+/public/pdfjs/
+/.next/
+/.data/
+/out/
+/dist/
+/.mixdog/
+*.tsbuildinfo
+.env*
+!.env.example
